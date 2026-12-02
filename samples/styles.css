@@ -1,0 +1,38 @@
+@import url("https://fonts.example.com/inter.css");
+
+:root {
+  --emerald: #74c69d;
+  --surface: rgb(26 32 29 / 100%);
+  --radius: 0.5rem;
+}
+
+/* Header layout */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--radius) * 2) 1rem;
+  background-color: var(--surface);
+}
+
+.site-header nav > ul li a:hover,
+#top .logo::after {
+  color: var(--emerald) !important;
+  text-decoration: none;
+  transition: color 150ms ease-in-out;
+}
+
+input[type="email"]:focus-visible {
+  outline: 2px solid var(--emerald);
+}
+
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
+  .site-header {
+    flex-direction: column;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

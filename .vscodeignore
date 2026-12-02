@@ -1,0 +1,9 @@
+.vscode/**
+.github/**
+.gitignore
+.gitattributes
+samples/**
+scripts/**
+node_modules/**
+**/*.vsix
+**/*.map

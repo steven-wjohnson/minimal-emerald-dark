@@ -1,0 +1,62 @@
+{
+  "name": "minimal-emerald-dark",
+  "displayName": "Minimal Emerald Dark",
+  "description": "A calm, low-noise dark theme: four soft hues, bold instead of extra colors, and no italics. Tuned for Java, JavaScript, TypeScript, React, Vue, HTML and CSS.",
+  "version": "1.0.0",
+  "publisher": "steven-wjohnson",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1b1e23",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "color theme",
+    "minimal",
+    "emerald",
+    "green",
+    "low contrast",
+    "eye strain",
+    "no italics",
+    "java",
+    "javascript",
+    "typescript",
+    "react",
+    "vue",
+    "html",
+    "css"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/steven-wjohnson/minimal-emerald-dark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/steven-wjohnson/minimal-emerald-dark/issues"
+  },
+  "homepage": "https://github.com/steven-wjohnson/minimal-emerald-dark#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Minimal Emerald Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/minimal-emerald-dark-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "icon": "node scripts/generate-icon.js",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.2.0"
+  }
+}
