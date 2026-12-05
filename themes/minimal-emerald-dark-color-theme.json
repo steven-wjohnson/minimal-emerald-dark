@@ -490,7 +490,7 @@
         "storage.type.class.javadoc",
         "keyword.other.documentation.javadoc"
       ],
-      "settings": { "foreground": "#6f7f77", "fontStyle": "bold" }
+      "settings": { "foreground": "#6f7f77", "fontStyle": "" }
     },
     {
       "name": "Doc comment types and names",
@@ -523,16 +523,22 @@
         "keyword.operator.of",
         "keyword.operator.spread",
         "keyword.operator.rest",
-        "storage.type.function.arrow",
+        "storage.type.function.arrow"
+      ],
+      "settings": { "foreground": "#74c69d", "fontStyle": "" }
+    },
+    {
+      "name": "this / super / self (base white)",
+      "scope": [
         "variable.language",
         "variable.language.this",
         "variable.language.super",
         "variable.language.special.self"
       ],
-      "settings": { "foreground": "#74c69d", "fontStyle": "" }
+      "settings": { "foreground": "#d3dbd5", "fontStyle": "" }
     },
     {
-      "name": "Control flow and module keywords (bold emerald)",
+      "name": "Control flow and module keywords",
       "scope": [
         "keyword.control",
         "keyword.control.flow",
@@ -555,7 +561,7 @@
         "storage.modifier.import.java",
         "storage.modifier.package.java"
       ],
-      "settings": { "foreground": "#74c69d", "fontStyle": "bold" }
+      "settings": { "foreground": "#74c69d", "fontStyle": "" }
     },
 
     {
@@ -637,7 +643,7 @@
       "settings": { "foreground": "#dccb8e", "fontStyle": "" }
     },
     {
-      "name": "Language constants: true, false, null, undefined, NaN (bold yellow)",
+      "name": "Language constants: true, false, null, undefined, NaN",
       "scope": [
         "constant.language",
         "constant.language.boolean",
@@ -650,28 +656,38 @@
         "constant.other.enum.java",
         "constant.other.java"
       ],
-      "settings": { "foreground": "#dccb8e", "fontStyle": "bold" }
+      "settings": { "foreground": "#dccb8e", "fontStyle": "" }
     },
 
     {
-      "name": "Functions and methods (regular blue)",
+      "name": "Function and method declarations (regular blue)",
       "scope": [
         "entity.name.function",
         "entity.name.method",
-        "support.function",
-        "support.function.dom",
-        "meta.function-call entity.name.function",
-        "meta.method-call entity.name.function",
-        "variable.function",
-        "entity.name.function.member",
-        "meta.require",
-        "support.function.any-method",
-        "entity.name.function.tagged-template"
+        "entity.name.function.member"
       ],
       "settings": { "foreground": "#8db4d9", "fontStyle": "" }
     },
     {
-      "name": "Types, classes, interfaces, enums (bold blue)",
+      "name": "Function and method calls, built-in functions (base white)",
+      "scope": [
+        "support.function",
+        "support.function.dom",
+        "support.function.any-method",
+        "meta.function-call entity.name.function",
+        "meta.function-call.generic",
+        "meta.method-call entity.name.function",
+        "meta.method-call entity.name.method",
+        "meta.method-invocation entity.name.function",
+        "meta.function-call support.function",
+        "variable.function",
+        "meta.require",
+        "entity.name.function.tagged-template"
+      ],
+      "settings": { "foreground": "#d3dbd5", "fontStyle": "" }
+    },
+    {
+      "name": "Types, classes, interfaces, enums",
       "scope": [
         "entity.name.type",
         "entity.name.class",
@@ -699,7 +715,7 @@
         "new.expr entity.name.type",
         "meta.class entity.name.type"
       ],
-      "settings": { "foreground": "#8db4d9", "fontStyle": "bold" }
+      "settings": { "foreground": "#8db4d9", "fontStyle": "" }
     },
     {
       "name": "Java/TS keywords that the grammars scope as storage.type should stay emerald",
@@ -788,7 +804,7 @@
       "settings": { "foreground": "#74c69d", "fontStyle": "" }
     },
     {
-      "name": "Components in JSX / Vue templates (bold blue, same as types)",
+      "name": "Components in JSX / Vue templates (blue, same as types)",
       "scope": [
         "support.class.component",
         "support.class.component.js",
@@ -798,7 +814,7 @@
         "entity.name.tag.vue",
         "entity.name.type.class.component"
       ],
-      "settings": { "foreground": "#8db4d9", "fontStyle": "bold" }
+      "settings": { "foreground": "#8db4d9", "fontStyle": "" }
     },
     {
       "name": "Tag brackets",
@@ -927,7 +943,7 @@
         "support.function.var.css",
         "support.function.misc.scss"
       ],
-      "settings": { "foreground": "#8db4d9", "fontStyle": "" }
+      "settings": { "foreground": "#d3dbd5", "fontStyle": "" }
     },
     {
       "name": "CSS at-rules and !important",
@@ -942,7 +958,7 @@
         "keyword.other.important.css",
         "keyword.operator.logical.and.media"
       ],
-      "settings": { "foreground": "#74c69d", "fontStyle": "bold" }
+      "settings": { "foreground": "#74c69d", "fontStyle": "" }
     },
 
     {
@@ -963,7 +979,7 @@
         "entity.name.section.markdown",
         "punctuation.definition.heading.markdown"
       ],
-      "settings": { "foreground": "#74c69d", "fontStyle": "bold" }
+      "settings": { "foreground": "#74c69d", "fontStyle": "" }
     },
     {
       "name": "Markdown bold",
@@ -1040,23 +1056,27 @@
 
   "semanticTokenColors": {
     "namespace": { "foreground": "#d3dbd5", "bold": false },
-    "type": { "foreground": "#8db4d9", "bold": true },
-    "class": { "foreground": "#8db4d9", "bold": true },
-    "interface": { "foreground": "#8db4d9", "bold": true },
-    "enum": { "foreground": "#8db4d9", "bold": true },
-    "struct": { "foreground": "#8db4d9", "bold": true },
-    "typeParameter": { "foreground": "#8db4d9", "bold": true },
-    "record": { "foreground": "#8db4d9", "bold": true },
+    "type": { "foreground": "#8db4d9", "bold": false },
+    "class": { "foreground": "#8db4d9", "bold": false },
+    "interface": { "foreground": "#8db4d9", "bold": false },
+    "enum": { "foreground": "#8db4d9", "bold": false },
+    "struct": { "foreground": "#8db4d9", "bold": false },
+    "typeParameter": { "foreground": "#8db4d9", "bold": false },
+    "record": { "foreground": "#8db4d9", "bold": false },
     "annotation": { "foreground": "#74c69d", "bold": false },
     "decorator": { "foreground": "#74c69d", "bold": false },
-    "function": { "foreground": "#8db4d9", "bold": false },
-    "method": { "foreground": "#8db4d9", "bold": false },
-    "member": { "foreground": "#8db4d9", "bold": false },
-    "macro": { "foreground": "#8db4d9", "bold": false },
+    "function": { "foreground": "#d3dbd5", "bold": false },
+    "method": { "foreground": "#d3dbd5", "bold": false },
+    "member": { "foreground": "#d3dbd5", "bold": false },
+    "macro": { "foreground": "#d3dbd5", "bold": false },
+    "function.declaration": { "foreground": "#8db4d9", "bold": false },
+    "method.declaration": { "foreground": "#8db4d9", "bold": false },
+    "member.declaration": { "foreground": "#8db4d9", "bold": false },
+    "macro.declaration": { "foreground": "#8db4d9", "bold": false },
     "variable": { "foreground": "#d3dbd5", "bold": false },
     "parameter": { "foreground": "#d3dbd5", "bold": false },
     "property": { "foreground": "#d3dbd5", "bold": false },
-    "enumMember": { "foreground": "#dccb8e", "bold": true },
+    "enumMember": { "foreground": "#dccb8e", "bold": false },
     "event": { "foreground": "#d3dbd5", "bold": false },
     "label": { "foreground": "#d3dbd5", "bold": false },
     "keyword": { "foreground": "#74c69d" },
@@ -1066,8 +1086,8 @@
     "regexp": { "foreground": "#dccb8e" },
     "operator": { "foreground": "#929e98" },
     "comment": { "foreground": "#6f7f77", "italic": false },
-    "variable.static.readonly": { "foreground": "#dccb8e", "bold": true },
-    "property.static.readonly": { "foreground": "#dccb8e", "bold": true },
+    "variable.static.readonly": { "foreground": "#dccb8e", "bold": false },
+    "property.static.readonly": { "foreground": "#dccb8e", "bold": false },
     "*.deprecated": { "strikethrough": true }
   }
 }

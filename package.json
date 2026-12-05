@@ -1,8 +1,8 @@
 {
   "name": "minimal-emerald-dark",
   "displayName": "Minimal Emerald Dark",
-  "description": "A calm, low-noise dark theme: four soft hues, bold instead of extra colors, and no italics. Tuned for Java, JavaScript, TypeScript, React, Vue, HTML and CSS.",
-  "version": "1.0.0",
+  "description": "A calm, low-noise dark theme: four soft hues, one font weight, and no bold or italics. Tuned for Java, JavaScript, TypeScript, React, Vue, HTML and CSS.",
+  "version": "1.1.0",
   "publisher": "steven-wjohnson",
   "license": "MIT",
   "icon": "images/icon.png",

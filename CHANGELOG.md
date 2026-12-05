@@ -1,8 +1,12 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
-- Changed the editor and UI backgrounds from a green-tinted charcoal to a cool, near-neutral charcoal. Syntax colors are unchanged.
+- Changed the editor and UI backgrounds from a green-tinted charcoal to a cool, near-neutral charcoal. The color values themselves are unchanged.
+- Removed all bold from syntax highlighting. Every token now uses the same font weight. Bold text in Markdown is still shown as bold.
+- Function and method calls, including built-ins like `console.log` and `fetch`, are now white instead of blue. Function and method declarations stay blue.
+- `this`, `super` and `self` are now white instead of emerald.
+- CSS functions such as `rgb()`, `var()` and `calc()` are now white instead of blue.
 
 ## 1.0.0
 

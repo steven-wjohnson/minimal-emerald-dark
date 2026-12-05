@@ -2,40 +2,40 @@
 
 A calm dark theme for Visual Studio Code. It uses only a few colors, so you can read code without the visual noise many popular themes create.
 
-Minimal Emerald Dark uses **four soft hues** and **bold text** to show what each piece of code is. It never uses italics. It is tuned for **Java, JavaScript, TypeScript, React (JSX/TSX), Vue, HTML and CSS**.
+Minimal Emerald Dark uses **four soft hues** to show what each piece of code is. All code uses one font weight, with no bold and no italics. It is tuned for **Java, JavaScript, TypeScript, React (JSX/TSX), Vue, HTML and CSS**.
 
 ## Design principles
 
 - **Few colors, each with one job.** Every syntax color stands for one kind of thing, the same way in every language.
-- **Weight instead of more hues.** Bold separates related ideas that share a color. For example, a type and a function share blue, and a type is bold.
-- **No italics.** Italic text is harder to read in most coding fonts, so this theme never uses it.
+- **Color where it helps most.** Color goes on what you scan for: keywords, declarations, types and literals. Code you mostly read past, like function calls and `this`, stays in the base white. This keeps verbose, explicitly typed languages such as Java calm.
+- **One font weight, no italics.** Every token uses the same regular weight, so nothing jumps out just because of its style. Italic text is harder to read in most coding fonts, so this theme never uses it.
 - **Balanced contrast.** All syntax colors sit within a narrow contrast band against the background (about 7.5:1 to 10:1), so no single color pulls your eye. Comments and punctuation are lower in contrast so they stay in the background.
 - **Analogous palette.** Green, blue and yellow sit next to each other on the color wheel. All colors are slightly desaturated and similar in lightness, so the palette feels even. The background is a cool, near-neutral charcoal, so it stays out of the way and lets the syntax colors stand out.
 - **No rainbow brackets.** VS Code's bracket-pair colorization is set to a single muted grey.
 
 ## Palette
 
-| Role | Color | Style |
-| --- | --- | --- |
-| Background | `#1b1e23` cool charcoal | |
-| Identifiers: variables, properties, parameters, attribute names | `#d3dbd5` soft white | regular |
-| Declaration keywords: `const`, `class`, `public`, `static`, `=>` | `#74c69d` emerald | regular |
-| Control flow: `if`, `return`, `for`, `try`, `import`, `export` | `#74c69d` emerald | **bold** |
-| Markup tags: `<div>`, `<template>`, CSS element selectors | `#74c69d` emerald | regular |
-| Functions and methods | `#8db4d9` soft blue | regular |
-| Types, classes, interfaces, components | `#8db4d9` soft blue | **bold** |
-| Strings, numbers, CSS values | `#dccb8e` wheat | regular |
-| `true`, `false`, `null`, enum members, static constants | `#dccb8e` wheat | **bold** |
-| Operators and punctuation | `#929e98` grey | regular |
-| Comments | `#6f7f77` dim grey | regular |
-| Errors and invalid code | `#e0907f` soft coral | regular |
+| Role | Color |
+| --- | --- |
+| Background | `#1b1e23` cool charcoal |
+| Identifiers: variables, properties, parameters, attribute names | `#d3dbd5` soft white |
+| Function and method calls, built-in functions, `this` / `super` / `self`, CSS functions | `#d3dbd5` soft white |
+| Keywords: `const`, `class`, `public`, `if`, `return`, `import`, `=>` | `#74c69d` emerald |
+| Markup tags: `<div>`, `<template>`, CSS element selectors | `#74c69d` emerald |
+| Function and method declarations | `#8db4d9` soft blue |
+| Types, classes, interfaces, components, CSS class and id selectors | `#8db4d9` soft blue |
+| Strings, numbers, CSS values | `#dccb8e` wheat |
+| `true`, `false`, `null`, enum members, static constants | `#dccb8e` wheat |
+| Operators and punctuation | `#929e98` grey |
+| Comments | `#6f7f77` dim grey |
+| Errors and invalid code | `#e0907f` soft coral |
 
 ### How to read it
 
-- **Emerald** means *language structure*: keywords and markup tags. Bold emerald marks code that changes control flow, so branches and exits are easy to spot.
-- **Blue** means *named behavior and shape*: functions are regular, types are bold.
-- **Wheat** means *literal data*: strings and numbers are regular, fixed constants are bold.
-- **White** means *your own names*: variables, properties and parameters.
+- **Emerald** means *language structure*: keywords and markup tags.
+- **Blue** means *where things are defined*: the names of functions and methods where they are declared, and types.
+- **Wheat** means *literal data*: strings, numbers and fixed constants.
+- **White** means *everything else you read*: variables, properties, parameters and function calls.
 
 ## Installation
 
